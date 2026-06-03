@@ -88,7 +88,7 @@ The Power BI dashboard provides insights into:
 - Delivery Delay Analysis
 - Operational KPIs
 
-![Supply Chain Dashboard](images/supply chain.png)
+![Supply Chain Dashboard](images/supplychain.png)
 
 ---
 
