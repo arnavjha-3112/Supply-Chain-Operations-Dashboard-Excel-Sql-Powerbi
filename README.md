@@ -10,6 +10,7 @@ _Analyzing sales performance, profitability, delivery efficiency, and regional o
 - <a href="#tools--technologies">Tools & Technologies</a>
 - <a href="#data-preparation">Data Preparation</a>
 - <a href="#analysis--key-findings">Analysis & Key Findings</a>
+- <a href="#sql-queries">SQL Queries</a>
 - <a href="#dashboard">Dashboard</a>
 - <a href="#final-recommendations">Final Recommendations</a>
 - <a href="#author--contact">Author & Contact</a>
@@ -75,6 +76,14 @@ The following business metrics were created:
 3. **Shipping Performance**: **Standard Class** and **Second Class** recorded the highest average delivery times (~4 days), while **Same Day** shipping achieved the fastest delivery (~0.5 days)
 4. **Delivery Delays**: Late delivery percentage stood at **54.83%**, with **Minor Delays** accounting for nearly **50%** of all delayed orders — indicating a significant but addressable operational gap
 5. **Delay Severity**: Severe delivery issues were relatively limited, suggesting that the majority of delays are minor and actionable through process improvements
+
+---
+
+<h2><a class="anchor" id="sql-queries"></a>
+SQL Queries</h2>
+
+All SQL queries used for analysis:  
+[View SQL Queries](sql/supply_chain_queries.sql)
 
 ---
 
