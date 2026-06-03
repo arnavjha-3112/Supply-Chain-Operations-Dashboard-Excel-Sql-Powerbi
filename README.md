@@ -41,7 +41,7 @@ Supply chain inefficiencies can negatively impact customer satisfaction, profita
 
 - Dataset used in this project: [Dataset Link](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis?utm_source=chatgpt.com)
 
---
+---
 
 <h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>
 
