@@ -7,6 +7,7 @@ _Analyzing sales performance, profitability, delivery efficiency, and regional o
 ## 📌 Table of Contents
 - <a href="#overview">Overview</a>
 - <a href="#business-problem">Business Problem</a>
+- <a href="#dataset">Dataset</a>
 - <a href="#tools--technologies">Tools & Technologies</a>
 - <a href="#data-preparation">Data Preparation</a>
 - <a href="#analysis--key-findings">Analysis & Key Findings</a>
@@ -35,6 +36,12 @@ Supply chain inefficiencies can negatively impact customer satisfaction, profita
 - Generate actionable business recommendations
 
 ---
+
+<h2><a class="anchor" id="dataset"></a>Dataset</h2>
+
+- Dataset used in this project: [Dataset Link](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis?utm_source=chatgpt.com)
+
+--
 
 <h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>
 
